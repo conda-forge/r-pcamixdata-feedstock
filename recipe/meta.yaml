@@ -3,7 +3,7 @@
 
 package:
   name: r-pcamixdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 70d79c479ce86e6541c8c17e5d8cd0f8129beef4788f376b336072c896d5993a
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
